@@ -1,4 +1,4 @@
-[Home](Home)
+[Home](https://github.com/gannazhyrnova/tcloc_indproject/wiki/Home)
 
 - [How file sharing works in Nextcloud](https://github.com/gannazhyrnova/tcloc_indproject/wiki/Topic-01.-How-file-sharing-works-in-Nextcloud)
 - [Choose how to share a file](https://github.com/gannazhyrnova/tcloc_indproject/wiki/Topic-02.-Choose-how-to-share-a-file)
@@ -16,6 +16,6 @@
 - [Create a share through the API](https://github.com/gannazhyrnova/tcloc_indproject/wiki/Topic-14.-Create-a-share-through-the-API)
 - [Remove a share through the API](https://github.com/gannazhyrnova/tcloc_indproject/wiki/Topic-15.-Remove-a-share-through-the-API)
 
-[API overview](Nextcloud-File-Sharing-API)
+[API overview](https://github.com/gannazhyrnova/tcloc_indproject/wiki/Nextcloud-File-Sharing-API)
 
-[Review record](AI-use-and-review-record)
+[Review record](https://github.com/gannazhyrnova/tcloc_indproject/wiki/AI-use-and-review-record)
