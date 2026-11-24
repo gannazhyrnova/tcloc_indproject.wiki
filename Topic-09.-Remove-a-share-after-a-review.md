@@ -1,31 +1,37 @@
-When the review ends, remove Maya’s direct share or the public link you created for the external reviewer. You can remove either share from `Review-draft.odt` in Nextcloud Files. The draft stays in **Project Review**.
+# How to remove a share
 
-## Before you begin
+## Summary
 
-Sign in to Nextcloud in your web browser using the account that manages the share. If the file has several public links, have the URL you sent to the reviewer available so you can identify the right link.
+End access granted by a specific individual share or public link.
 
-## Remove the share
+## Prerequisites
 
-1. In **Files → All files**, open **Project Review**.
-2. Select the **Share** icon next to `Review-draft.odt` to open the sharing panel.
-3. Identify the share you want to remove.
+Sign in using an account that can manage the share. Identify the recipient or exact public URL to remove.
 
-   | To end access for | Select |
-   |---|---|
-   | Maya | Her individual share. Check the username if several people have the same display name. |
-   | The external reviewer | The public link you sent them. If there are several links, copy and compare the URL of each candidate with the one you sent. |
+## Steps
 
-4. Open the options for the selected share and select **Unshare**. Confirm if prompted.
+1. Open **Files**.
+2. Locate the shared file or folder.
+3. Select its **Share** icon.
+4. Identify the individual recipient or public link to remove.
+5. Open the options for that share.
+6. Select **Unshare**.
+7. Confirm if prompted.
 
-   ![Nextcloud public file sharing options with the Unshare command](https://docs.nextcloud.com/server/stable/user_manual/_images/sharing_public_file.png)
+![Nextcloud public file sharing options with the Unshare command](https://docs.nextcloud.com/server/stable/user_manual/_images/sharing_public_file.png)
 
-   *The public file share menu in the Nextcloud User Manual.*
+## Result
 
-## Verify that access ended
+The selected share disappears. Test a removed public URL in a private window. If an individual still has access, check other shares and parent folders. Downloaded copies remain with recipients.
 
-- **Direct share.** Check that Maya’s individual share no longer appears in the sharing panel. If she can still open the file, check for access through another share. For access granted through **Project Review** or another parent folder, look under **Others with access** if that option is available. Before removing a folder or group share, check who else uses it.
-- **Public link.** Open the removed URL in a private browser window. It should no longer give access to the draft.
+## Example
 
-Removing a share ends access through that share. Anyone who downloaded the draft earlier keeps their copy.
+Remove Maya’s direct share for `Review-draft.odt`. If an external reviewer used a separate public link, remove that exact link separately.
 
-Source: [Nextcloud User Manual — File sharing](https://docs.nextcloud.com/server/stable/user_manual/en/files/sharing.html)
+## Related topics
+
+- [Troubleshoot access to a shared file](https://github.com/gannazhyrnova/tcloc_indproject/wiki/Topic-13.-Troubleshoot-access-to-a-shared-file)
+
+## Sources
+
+[Nextcloud User Manual](https://docs.nextcloud.com/server/stable/user_manual/en/files/sharing.html)
