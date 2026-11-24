@@ -1,30 +1,41 @@
-Give Maya access to `Review-draft.odt` so she can review it in Nextcloud Files. This example gives her permission to view the draft.
+# How to share a file with a teammate
 
-## Before you begin
+## Summary
 
-- Sign in to Nextcloud in your web browser.
-- Make sure `Review-draft.odt` is in the **Project Review** folder and you have permission to share it.
-- Confirm Maya’s Nextcloud username so you can identify her if several people have the same display name.
+Give a specific Nextcloud user access to a file and choose their permissions.
 
-## Share the draft
+## Prerequisites
 
-1. In **Files → All files**, open **Project Review**.
-2. Select the **Share** icon next to `Review-draft.odt` to open the sharing panel.
-3. Search for Maya by her Nextcloud username. Select her user account from the results.
-4. Review the permissions for Maya’s share. Choose the option that allows her to view the file without editing it, then save the share or any permission changes if prompted.
+Sign in to Nextcloud. You need permission to share the file and the recipient’s Nextcloud username.
 
-   ![Nextcloud sharing panel showing permission options for an internal share](https://docs.nextcloud.com/server/stable/user_manual/_images/sharing_internal.png)
+## Steps
 
-   *Internal sharing options in the Nextcloud User Manual. Labels and available options may vary with your setup.*
+1. Open **Files**.
+2. Locate the file you want to share.
+3. Select its **Share** icon.
+4. Enter the recipient’s username in the sharing search field.
+5. Select the intended user account from the results.
+6. Open the permission options for that share.
+7. Choose the permissions the recipient needs.
+8. Save the changes if prompted.
 
-## Verify the result
+![Nextcloud sharing panel showing permission options for an internal share](https://docs.nextcloud.com/server/stable/user_manual/_images/sharing_internal.png)
 
-In the sharing panel for `Review-draft.odt`, confirm that Maya is listed and that her permissions allow viewing without editing. If Maya’s account is set to ask before accepting incoming shares, she must accept the share before it appears in her files.
+## Result
 
-If Maya doesn’t appear in the search results, check her username and confirm that she has an account on the same Nextcloud instance. If she still doesn’t appear, ask your administrator whether internal sharing is restricted.
+The intended account appears in the sharing panel with the permissions you selected. The recipient may need to accept the share.
 
-## Next step
+## Example
 
-If Maya needs to edit the draft later, see **Change a teammate’s access to a file**.
+Maya is a fictional teammate with the example username `maya`. Share `Review-draft.odt` with that account and grant viewing access. Use a real account on your instance when testing.
 
-Source: [Nextcloud User Manual — Internal shares with users and groups](https://docs.nextcloud.com/server/stable/user_manual/en/files/sharing.html#internal-shares-with-users-and-groups)
+## Related topics
+
+- [Choose how to share a file](https://github.com/gannazhyrnova/tcloc_indproject/wiki/Topic-02.-Choose-how-to-share-a-file)
+- [Open a file shared with you](https://github.com/gannazhyrnova/tcloc_indproject/wiki/Topic-07%3A-Open-a-file-shared-with-you)
+- [Change a teammate’s access to a file](https://github.com/gannazhyrnova/tcloc_indproject/wiki/Topic-08.-Change-a-teammate%E2%80%99s-access-to-a-file)
+- [Remove a share after a review](https://github.com/gannazhyrnova/tcloc_indproject/wiki/Topic-09.-Remove-a-share-after-a-review)
+
+## Sources
+
+[Nextcloud User Manual](https://docs.nextcloud.com/server/stable/user_manual/en/files/sharing.html)
