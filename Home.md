@@ -1,4 +1,4 @@
-[Home](Home)
+[Home](https://github.com/gannazhyrnova/tcloc_indproject/wiki/Home)
 
 - [How file sharing works in Nextcloud](https://github.com/gannazhyrnova/tcloc_indproject/wiki/Topic-01.-How-file-sharing-works-in-Nextcloud)
 - [Choose how to share a file](https://github.com/gannazhyrnova/tcloc_indproject/wiki/Topic-02.-Choose-how-to-share-a-file)
