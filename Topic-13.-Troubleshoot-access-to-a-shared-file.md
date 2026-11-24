@@ -1,3 +1,7 @@
+# Troubleshoot access to a shared file
+
+## Summary
+
 If a reviewer can’t find, open, or edit `Review-draft.odt`, start with the symptom below. For an internal share, check the recipient’s Nextcloud account. For a public link, check the specific URL the reviewer received.
 
 | What you see | Check first | Who can fix it |
@@ -22,8 +26,8 @@ Tell the file owner or Nextcloud administrator which file you tried to open, whe
 
 ## Related topics
 
-- **Open a file shared with you**
-- **Change a teammate’s access to a file**
-- **Remove a share after a review**
+- [Open a file shared with you](https://github.com/gannazhyrnova/tcloc_indproject/wiki/Topic-07%3A-Open-a-file-shared-with-you)
+- [Change a teammate’s access to a file](https://github.com/gannazhyrnova/tcloc_indproject/wiki/Topic-08.-Change-a-teammate%E2%80%99s-access-to-a-file)
+- [Remove a share after a review](https://github.com/gannazhyrnova/tcloc_indproject/wiki/Topic-09.-Remove-a-share-after-a-review)
 
 Source: [Nextcloud User Manual — File sharing](https://docs.nextcloud.com/server/stable/user_manual/en/files/sharing.html)
