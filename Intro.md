@@ -64,6 +64,6 @@ Use the official OCS Share API as the source for request fields, headers, and re
 
 ## Updated navigation and review
 
-[Topic index](Home)
+[Topic index](https://github.com/gannazhyrnova/tcloc_indproject/wiki/Home)
 
 [AI use and review record](AI-use-and-review-record)
