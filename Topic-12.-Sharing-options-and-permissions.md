@@ -1,3 +1,7 @@
+# Sharing options and permissions
+
+## Summary
+
 Use this reference to check who can access a file or folder in Nextcloud Files and what they can do with it. The sharing method determines who can get access. Permissions determine which actions they can take.
 
 ## Sharing methods
@@ -41,8 +45,8 @@ Suppose Maya has a direct share for `Review-draft.odt` and also has access throu
 
 ## Related topics
 
-- **Choose how to share a file** to match the sharing method to your audience.
-- **Change a teammate’s access to a file** to update an existing share.
-- **Remove a share after a review** to end access through a specific share or link.
+- [Choose how to share a file](https://github.com/gannazhyrnova/tcloc_indproject/wiki/Topic-02.-Choose-how-to-share-a-file) to match the sharing method to your audience.
+- [Change a teammate’s access to a file](https://github.com/gannazhyrnova/tcloc_indproject/wiki/Topic-08.-Change-a-teammate%E2%80%99s-access-to-a-file) to update an existing share.
+- [Remove a share after a review](https://github.com/gannazhyrnova/tcloc_indproject/wiki/Topic-09.-Remove-a-share-after-a-review) to end access through a specific share or link.
 
 Source: [Nextcloud User Manual — File sharing](https://docs.nextcloud.com/server/stable/user_manual/en/files/sharing.html)
