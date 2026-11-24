@@ -1,4 +1,8 @@
-Use the Nextcloud OCS Share API to remove Maya’s direct share for `Review-draft.odt` when the review ends. The draft stays in **Project Review**. Maya may still have access through another share, such as a share on the project folder.
+# Remove a share through the API
+
+## Summary
+
+Remove a specific share using its share ID. Access through other shares may continue.
 
 ## Endpoint
 
@@ -8,13 +12,15 @@ Authenticate with HTTP Basic authentication using a Nextcloud username and app p
 
 | Input | Value |
 |---|---|
-| `share_id` | Required path parameter. Use the ID returned in `ocs.data.id` by **Create a share through the API**. The example ID is `42`. |
+| `share_id` | Required path parameter. Use the ID returned in `ocs.data.id` by [Create a share through the API](https://github.com/gannazhyrnova/tcloc_indproject/wiki/Topic-14.-Create-a-share-through-the-API). The example ID is `42`. |
 | `OCS-APIRequest` | Required header. Set it to `true`. |
 | `Accept` | Set to `application/json` to request a JSON response. |
 
 Send the request with an empty body.
 
 ## Example request
+
+The examples use a fictional recipient Maya (username `maya`) and a sample file. Replace these values and the server URL with those from your instance.
 
 Replace the host, username, and share ID with values from your test instance. When curl prompts for a password, enter your app password.
 
@@ -50,6 +56,6 @@ An illustrative `200 OK` response for the OCS v2 endpoint looks like this:
 
 ## Verify the result
 
-In Nextcloud Files, open the sharing panel for `Review-draft.odt` and confirm that Maya’s direct share is gone. If she can still open the file, check for access through a group, another link, or a shared parent folder. See **Troubleshoot access to a shared file**.
+In Nextcloud Files, open the sharing panel for `Review-draft.odt` and confirm that Maya’s direct share is gone. If she can still open the file, check for access through a group, another link, or a shared parent folder. See [Troubleshoot access to a shared file](https://github.com/gannazhyrnova/tcloc_indproject/wiki/Topic-13.-Troubleshoot-access-to-a-shared-file).
 
 Sources: [Nextcloud OCS Share API](https://docs.nextcloud.com/server/stable/developer_manual/client_apis/OCS/ocs-share-api.html#delete-share), [OCS APIs overview](https://docs.nextcloud.com/server/stable/developer_manual/client_apis/OCS/ocs-api-overview.html), and [Nextcloud Share API controller](https://github.com/nextcloud/server/blob/master/apps/files_sharing/lib/Controller/ShareAPIController.php).
