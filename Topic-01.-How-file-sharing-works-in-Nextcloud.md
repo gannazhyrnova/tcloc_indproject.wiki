@@ -1,38 +1,31 @@
-When you need a teammate to review a draft, you can give them access to the file in Nextcloud Files. A **share** connects a file or folder to a recipient or a public link. The share’s **permissions** define what people can do with the shared item, such as view or edit it.
+# How file sharing works in Nextcloud
 
-## What a share connects
+## Summary
 
-In this example, you own `Review-draft.odt` in the `Project Review` folder. You share the draft with a teammate and give them view permission.
+A share grants access to a file or folder through a named recipient, a group, or a public link. Permissions define the actions available through that share.
+
+## Detailed Overview
+
+The file owner owns the stored item. A recipient receives access through a share. One item can have several shares, including access through a parent folder. Changing one share affects the access it grants. The administrator controls which sharing options are available.
 
 ```mermaid
-flowchart LR
-    A["File owner"] -->|Owns| B["Review-draft.odt"]
-    A -->|Creates| C["Share with view permission"]
+flowchart TD
+    A["File owner"] -->|Owns| B["File or folder"]
+    A -->|Creates| C["Share and permissions"]
     C -->|Applies to| B
-    C -->|Grants access to| D["Teammate"]
+    C -->|Grants access to| D["Recipient"]
 ```
 
-The **file owner** owns the item in Nextcloud. The **recipient** is the person or group given access through a share. In this example, the teammate is the recipient, and the view permission applies to the shared draft.
+## Example
 
-## How people get access
+Maya is a fictional teammate used only in worked examples. The example username is `maya`, the example file is `Review-draft.odt`, and its folder is `Project Review`. A direct share can grant her viewing access. If the folder also has a share granting editing access, removing the direct share may still leave access through the folder.
 
-| Sharing method | Who gets access | Example |
-|---|---|---|
-| Share with a person | A specific Nextcloud user | One teammate reviews the draft. |
-| Share with a group | Members of a Nextcloud group | The project team reviews the draft. |
-| Share through a public link | People who have the link and meet its access conditions | An external reviewer opens the draft using the link and, if required, a password. |
+## Related topics
 
-Your administrator controls which sharing options are available. For example, your organization may restrict public links or require them to expire.
+[Choose how to share a file](https://github.com/gannazhyrnova/tcloc_indproject/wiki/Topic-02.-Choose-how-to-share-a-file)
 
-## How access changes
+[Share a file with a teammate](https://github.com/gannazhyrnova/tcloc_indproject/wiki/Topic-05.-Share-a-file-with-a-teammate)
 
-A file can be available through several shares. For example, your teammate might have direct access to `Review-draft.odt` and also have access through a share on the `Project Review` folder.
+## Sources
 
-Changing or removing a share affects the access it grants. If you remove the teammate’s direct share, they may still have access through the shared folder. When checking who can access a file, consider both the file’s own shares and access it inherits from its parent folders.
-
-## Next steps
-
-- **Choose how to share a file** to find the right sharing method for your reviewer.
-- **Share a file with a teammate** when you’re ready to give a specific person access.
-
-Source: [Nextcloud User Manual — File sharing](https://docs.nextcloud.com/server/stable/user_manual/en/files/sharing.html)
+[Nextcloud User Manual](https://docs.nextcloud.com/server/stable/user_manual/en/files/sharing.html)
