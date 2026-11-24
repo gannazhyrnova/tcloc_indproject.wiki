@@ -1,3 +1,7 @@
+# Choose how to share a file
+
+## Summary
+
 Before sharing a file in Nextcloud Files, decide who needs access, what they need to do, and when their access should end.
 
 ## Choose by audience
@@ -18,8 +22,8 @@ If reviewers only need one draft, share `Review-draft.odt` itself. Share the `Pr
 
 ## Next steps
 
-- **Share a file with a teammate** to give a specific user access.
-- **Create a public link for an external reviewer** when the reviewer needs access through a link.
-- **Remove a share after a review** when recipients no longer need access.
+- [Share a file with a teammate](https://github.com/gannazhyrnova/tcloc_indproject/wiki/Topic-05.-Share-a-file-with-a-teammate) to give a specific user access.
+- [Create a public link for an external reviewer](https://github.com/gannazhyrnova/tcloc_indproject/wiki/Topic-06%3A-Create-a-public-link-for-an-external-reviewer) when the reviewer needs access through a link.
+- [Remove a share after a review](https://github.com/gannazhyrnova/tcloc_indproject/wiki/Topic-09.-Remove-a-share-after-a-review) when recipients no longer need access.
 
 Source: [Nextcloud User Manual — File sharing](https://docs.nextcloud.com/server/stable/user_manual/en/files/sharing.html)
