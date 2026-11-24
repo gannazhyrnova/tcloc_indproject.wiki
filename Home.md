@@ -1,4 +1,8 @@
-[Home](https://github.com/gannazhyrnova/tcloc_indproject/wiki/Home)
+# Nextcloud Files documentation
+
+Choose the topic that matches your goal. Each task includes its own starting requirements and steps. Examples use fictional teammate Maya and sample file Review-draft.odt. Substitute your own file and recipient.
+
+## Topics
 
 - [How file sharing works in Nextcloud](https://github.com/gannazhyrnova/tcloc_indproject/wiki/Topic-01.-How-file-sharing-works-in-Nextcloud)
 - [Choose how to share a file](https://github.com/gannazhyrnova/tcloc_indproject/wiki/Topic-02.-Choose-how-to-share-a-file)
@@ -16,6 +20,8 @@
 - [Create a share through the API](https://github.com/gannazhyrnova/tcloc_indproject/wiki/Topic-14.-Create-a-share-through-the-API)
 - [Remove a share through the API](https://github.com/gannazhyrnova/tcloc_indproject/wiki/Topic-15.-Remove-a-share-through-the-API)
 
-[API overview](Nextcloud-File-Sharing-API)
+## API and review information
 
-[Review record](AI-use-and-review-record)
+[Swagger reference and YAML](https://github.com/gannazhyrnova/tcloc_indproject/wiki/Nextcloud-File-Sharing-API)
+
+[AI use and review record](https://github.com/gannazhyrnova/tcloc_indproject/wiki/AI-use-and-review-record)
