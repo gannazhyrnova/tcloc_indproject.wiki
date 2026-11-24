@@ -1,30 +1,37 @@
-If you accidentally deleted `Review-draft.odt` from **Project Review**, restore it from **Deleted files** in Nextcloud Files. If the draft is still in the folder and you need its previous contents, see **Restore an earlier version of a file**.
+# How to restore a deleted file
 
-## Restore the draft
+## Summary
 
-1. Sign in to Nextcloud in your web browser and open **Files**.
-2. Select **Deleted files** in the sidebar.
-3. Find `Review-draft.odt`. If several entries have the same name, use the deletion date and original location, where shown, to identify the correct entry.
-4. Select **Restore** for that entry.
+Recover a deleted file from Nextcloud’s Deleted files view.
 
-## Check where Nextcloud restored the file
+## Prerequisites
 
-Open **Files → All files**, then look in **Project Review**. If the original folder no longer exists or you can’t write to it, look at the top level of **All files**. If a file with the same name already exists in the destination, Nextcloud gives the restored draft a unique name.
+Sign in to Nextcloud. The file must still be available in Deleted files. If someone else owns it, the owner may need to perform the recovery.
 
-```mermaid
-flowchart TD
-    A{"Can Nextcloud write to the original folder?"}
-    A -->|Yes| B["Check Project Review"]
-    A -->|No| C["Check the top level of All files"]
-    B --> D["Look for the draft, possibly renamed"]
-    C --> D
-```
+## Steps
 
-Open the restored draft and confirm it contains the text you expected.
+1. Open **Files**.
+2. Select **Deleted files**.
+3. Locate the deleted item.
+4. Check its deletion date and original location, where shown.
+5. Select **Restore** for that item.
+6. Return to **All files**.
+7. Look in the original folder.
+8. Check the top level of All files if the original location no longer exists or is not writable.
+9. Open the restored file.
 
-## If the file is missing from Deleted files
+## Result
 
-- If someone else owns the file, ask them to check **Deleted files** in their account. A deleted shared file may appear in the owner’s trash without appearing in yours.
-- If the file was permanently deleted or removed under your server’s retention policy, look for a separate copy or ask your administrator whether a backup is available.
+The recovered file is available again. Nextcloud may give it a unique name if another item has the same name. If absent from Deleted files, ask the owner or administrator about available copies or backups.
 
-Source: [Nextcloud User Manual — Deleted files](https://docs.nextcloud.com/server/stable/user_manual/en/files/deleted_file_management.html)
+## Example
+
+Restore `Review-draft.odt` deleted from `Project Review`. Check that folder first, then the top level of All files if required.
+
+## Related topics
+
+- [Restore an earlier version of a file](https://github.com/gannazhyrnova/tcloc_indproject/wiki/Topic-10.-Restore-an-earlier-version-of-a-file)
+
+## Sources
+
+[Nextcloud User Manual](https://docs.nextcloud.com/server/stable/user_manual/en/files/deleted_file_management.html)
