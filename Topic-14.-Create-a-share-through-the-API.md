@@ -1,4 +1,8 @@
-Use the Nextcloud OCS Share API to give Maya read access to `Review-draft.odt` in the **Project Review** folder. Save the share ID from the response so you can remove that share after the review.
+# Create a share through the API
+
+## Summary
+
+Create an individual user share for a file using the Nextcloud OCS Share API. Save the returned share ID to manage that share later.
 
 ## Endpoint
 
@@ -22,6 +26,8 @@ Send the request to your Nextcloud base URL. Authenticate with HTTP Basic authen
 | `permissions` | Integer, optional | `1` for read access. Supply it explicitly for this review. |
 
 ## Example request
+
+The examples use a fictional recipient Maya (username `maya`) and a sample file. Replace these values and the server URL with those from your instance.
 
 Replace the example host and usernames with values from your test instance. When curl prompts for a password, enter your app password.
 
@@ -57,7 +63,7 @@ A successful request returns HTTP `200 OK`. The example below shows the fields y
 }
 ```
 
-Read the share identifier from `ocs.data.id`. In this example it is `42`. Use that value as `share_id` in **Remove a share through the API**.
+Read the share identifier from `ocs.data.id`. In this example it is `42`. Use that value as `share_id` in [Remove a share through the API](https://github.com/gannazhyrnova/tcloc_indproject/wiki/Topic-15.-Remove-a-share-through-the-API).
 
 | If the request fails | What to check |
 |---|---|
