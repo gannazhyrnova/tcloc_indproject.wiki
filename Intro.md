@@ -61,3 +61,9 @@ Use the official OCS Share API as the source for request fields, headers, and re
 - [Nextcloud file sharing](https://docs.nextcloud.com/server/stable/user_manual/en/files/sharing.html)
 - [Nextcloud version control](https://docs.nextcloud.com/server/stable/user_manual/en/files/version_control.html)
 - [Nextcloud OCS Share API](https://docs.nextcloud.com/server/stable/developer_manual/client_apis/OCS/ocs-share-api.html)
+
+## Updated navigation and review
+
+[Topic index](Home)
+
+[AI use and review record](AI-use-and-review-record)
