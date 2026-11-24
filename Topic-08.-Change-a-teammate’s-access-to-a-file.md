@@ -1,30 +1,40 @@
-When Maya finishes editing `Review-draft.odt`, change her share so she can still read the draft without editing it.
+# How to change a user’s access to a file
 
-## Before you begin
+## Summary
 
-Sign in to Nextcloud in your web browser. Make sure `Review-draft.odt` is in **Project Review**, Maya already has a share with editing access, and you can manage that share. If you gave Maya viewing access in **Share a file with a teammate**, her share already has the intended setting.
+Update permissions on an existing individual share.
 
-## Change the share permissions
+## Prerequisites
 
-1. In **Files → All files**, open **Project Review**.
-2. Select the **Share** icon next to `Review-draft.odt`.
-3. In the sharing panel, find Maya’s existing share and open its permission options.
+Sign in using an account that can manage the share. Identify the recipient and the required new permissions.
 
-   ![Nextcloud sharing panel showing permission options for an internal share](https://docs.nextcloud.com/server/stable/user_manual/_images/sharing_internal.png)
+## Steps
 
-   *Internal sharing options in the Nextcloud User Manual. The controls may vary with your setup.*
+1. Open **Files**.
+2. Locate the shared file.
+3. Select its **Share** icon.
+4. Find the recipient’s existing share.
+5. Open that share’s permission options.
+6. Select the required permissions.
+7. Save the changes if prompted.
+8. Reopen the permission options to verify the settings.
 
-4. Choose viewing access. If your setup presents individual permissions, keep viewing enabled and turn editing off.
-5. Save or apply the changes if prompted.
+![Nextcloud sharing panel showing permission options for an internal share](https://docs.nextcloud.com/server/stable/user_manual/_images/sharing_internal.png)
 
-## Verify the result
+## Result
 
-Reopen the permissions for Maya’s share. Confirm that she is still listed, viewing is allowed, and editing is disabled.
+The selected share shows the updated permissions. If the user retains broader access, check group shares and shared parent folders.
 
-If Maya can still edit, check whether she has editing access through a group or a share on **Project Review**. The change applies to her individual share. Before changing a group or folder share, check who else relies on it.
+## Example
 
-## Next step
+If the fictional recipient Maya has editing access to `Review-draft.odt`, change her individual share to viewing access.
 
-When Maya no longer needs the draft, see **Remove a share after a review**.
+## Related topics
 
-Source: [Nextcloud User Manual — File sharing](https://docs.nextcloud.com/server/stable/user_manual/en/files/sharing.html#internal-shares-with-users-and-groups)
+- [Sharing options and permissions](https://github.com/gannazhyrnova/tcloc_indproject/wiki/Topic-12.-Sharing-options-and-permissions)
+- [Remove a share after a review](https://github.com/gannazhyrnova/tcloc_indproject/wiki/Topic-09.-Remove-a-share-after-a-review)
+- [Troubleshoot access to a shared file](https://github.com/gannazhyrnova/tcloc_indproject/wiki/Topic-13.-Troubleshoot-access-to-a-shared-file)
+
+## Sources
+
+[Nextcloud User Manual](https://docs.nextcloud.com/server/stable/user_manual/en/files/sharing.html)
