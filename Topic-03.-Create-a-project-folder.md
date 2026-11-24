@@ -1,24 +1,35 @@
-Create a folder named `Project Review` in Nextcloud Files to hold the draft you’ll upload for review.
+# How to create a folder
 
-## Before you begin
+## Summary
 
-Sign in to Nextcloud in your web browser. If you want to create the folder inside a shared folder, make sure you have permission to add items there.
+Create a folder to organize files in the location you choose.
 
-## Create the folder
+## Prerequisites
 
-1. Open **Files** and select **All files** in the sidebar.
-2. Go to the location where you want the new folder. For this guide, use the top level of **All files**. If you’re already inside a folder, use the breadcrumb bar above the file list to return to the top level.
-3. Above the file list, select **+**, then select **New folder**.
-4. Enter `Project Review` as the folder name and confirm.
+Sign in to Nextcloud in a web browser. You need permission to add items in the destination folder.
 
-## Verify the result
+## Steps
 
-Check that **Project Review** appears in the file list at the location you selected. Open it and confirm that the breadcrumb bar shows **Project Review** and the folder is empty.
+1. Open **Files**.
+2. Select **All files**.
+3. Open the location where you want the new folder.
+4. Select **+** above the file list.
+5. Select **New folder**.
+6. Enter a folder name.
+7. Confirm the name.
 
-If **New folder** is unavailable inside a shared folder, return to the top level of **All files** for this exercise. If the folder must go inside the shared folder, ask its owner for permission to add items.
+## Result
 
-## Next step
+The new folder appears in the destination. Open it and check its name in the breadcrumb.
 
-Upload `Review-draft.odt` to the folder. See **Upload a file to the project folder**.
+## Example
 
-Source: [Nextcloud User Manual — Accessing your files using the web interface](https://docs.nextcloud.com/server/stable/user_manual/en/files/access_webgui.html)
+Create a folder named `Project Review` at the top level of All files. This folder will hold the example draft.
+
+## Related topics
+
+- [Upload a file to the project folder](https://github.com/gannazhyrnova/tcloc_indproject/wiki/Topic-04.-Upload-a-file-to-the-project-folder)
+
+## Sources
+
+[Nextcloud User Manual](https://docs.nextcloud.com/server/stable/user_manual/en/files/access_webgui.html)
